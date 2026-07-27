@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Environment / secrets
+.env
+*.pem
+*.key
+
+# ELK stack local data/volumes
+esdata/
+logstash/data/
+*.log
+
+# Lab artefacts not meant for the repo
+*.tmp
+sample_logs/*.raw
